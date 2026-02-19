@@ -1,0 +1,3 @@
+/home/manoel/engineering/cpp_foundations/project01/build/CMakeFiles/project01.dir
+/home/manoel/engineering/cpp_foundations/project01/build/CMakeFiles/edit_cache.dir
+/home/manoel/engineering/cpp_foundations/project01/build/CMakeFiles/rebuild_cache.dir

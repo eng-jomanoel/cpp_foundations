@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/project01.dir/link.d CMakeFiles/project01.dir/src/main.cpp.o CMakeFiles/project01.dir/src/math_utils.cpp.o -o project01
